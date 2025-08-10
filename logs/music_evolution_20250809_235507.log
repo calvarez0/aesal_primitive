@@ -1,0 +1,74 @@
+2025-08-09 23:55:07,415 - src.evolution.map_elites - INFO - Initialized MAP-Elites grid with dimensions (10, 10)
+2025-08-09 23:55:07,416 - src.core.system - INFO - Initializing music evolution system...
+2025-08-09 23:55:07,416 - src.generators.music_generator - INFO - Initializing music generator pool...
+2025-08-09 23:55:07,416 - src.generators.music_generator - INFO - Synthetic-only mode enabled
+2025-08-09 23:55:07,416 - SyntheticGenerator - INFO - Initializing synthetic generator (fallback)
+2025-08-09 23:55:07,416 - src.generators.music_generator - INFO - Synthetic generator added to pool (synthetic-only mode)
+2025-08-09 23:55:07,416 - src.generators.music_generator - INFO - Generator pool initialized with 1 generators
+2025-08-09 23:55:07,416 - src.analysis.audio_analyzer - INFO - Initializing audio analyzer...
+2025-08-09 23:55:07,416 - src.analysis.audio_analyzer - INFO - Loading CLAP model: laion/clap-htsat-unfused
+2025-08-09 23:55:08,421 - src.analysis.audio_analyzer - INFO - CLAP model loaded successfully
+2025-08-09 23:55:08,533 - src.analysis.audio_analyzer - ERROR - Failed to initialize Essentia: module 'essentia.standard' has no attribute 'SpectralRolloffTime'
+2025-08-09 23:55:08,533 - src.analysis.audio_analyzer - INFO - Audio analyzer initialization complete
+2025-08-09 23:55:08,533 - src.storage.archive_manager - INFO - Initializing archive manager...
+2025-08-09 23:55:08,559 - src.storage.archive_manager - INFO - Loaded existing vector index with 5 vectors
+2025-08-09 23:55:08,559 - src.storage.archive_manager - INFO - Archive manager initialization complete
+2025-08-09 23:55:08,593 - httpx - INFO - HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2025-08-09 23:55:08,595 - src.llm.conversation_manager - INFO - Connected to Ollama at http://localhost:11434
+2025-08-09 23:55:08,598 - src.storage.archive_manager - INFO - Loaded taste vector
+2025-08-09 23:55:08,598 - src.core.system - INFO - Loaded existing taste vector
+2025-08-09 23:55:08,598 - src.core.system - INFO - System initialization complete
+2025-08-09 23:55:08,598 - __main__ - INFO - Starting continuous evolution...
+2025-08-09 23:55:08,598 - src.core.system - INFO - Starting continuous evolution mode...
+2025-08-09 23:55:08,598 - src.core.system - INFO - Starting nightly cycle 1
+2025-08-09 23:55:08,620 - src.storage.archive_manager - WARNING - Embedding not found for clip f719d67a-0335-459b-aaaf-1329101fa5ee
+2025-08-09 23:55:08,627 - src.storage.archive_manager - WARNING - Embedding not found for clip 03329969-8a6a-4ae9-a604-e640ef7df07b
+2025-08-09 23:55:08,632 - src.storage.archive_manager - WARNING - Embedding not found for clip d889676a-398c-445b-96c6-fffcd4081e7e
+2025-08-09 23:55:08,637 - src.storage.archive_manager - WARNING - Embedding not found for clip 4440081d-1cb7-4167-9793-8189369e1a08
+2025-08-09 23:55:08,643 - src.storage.archive_manager - WARNING - Embedding not found for clip 8046a955-39d9-4589-950b-b999998391cf
+2025-08-09 23:55:08,649 - src.storage.archive_manager - WARNING - Embedding not found for clip afb83156-ee4c-4821-88e1-ea719752cec4
+2025-08-09 23:55:08,654 - src.storage.archive_manager - WARNING - Embedding not found for clip 27889da6-33dd-443e-90b4-30e272861d3a
+2025-08-09 23:55:08,661 - src.storage.archive_manager - WARNING - Embedding not found for clip c48a7848-41fa-4b6d-9218-1f2ba93f3631
+2025-08-09 23:55:08,667 - src.storage.archive_manager - WARNING - Embedding not found for clip f110c471-b594-4930-99af-b9be03548006
+2025-08-09 23:55:08,673 - src.storage.archive_manager - WARNING - Embedding not found for clip 5f0f7b5e-361b-439d-9cb7-616f5e535d08
+2025-08-09 23:55:08,678 - src.storage.archive_manager - WARNING - Embedding not found for clip 69311f73-ce32-4080-8b0d-4d58f9d49dfd
+2025-08-09 23:55:08,683 - src.storage.archive_manager - WARNING - Embedding not found for clip a327c7ee-a61b-4d34-b9e6-a71557a42931
+2025-08-09 23:55:08,689 - src.storage.archive_manager - WARNING - Embedding not found for clip 2b6a465d-464c-4fe5-ab0e-7d6dac492044
+2025-08-09 23:55:08,694 - src.storage.archive_manager - WARNING - Embedding not found for clip 1a1cdfe7-19e3-47c3-b438-c6725af2b1f9
+2025-08-09 23:55:08,699 - src.storage.archive_manager - WARNING - Embedding not found for clip 8924241f-2b81-4fb8-bef8-e834b36bfc01
+2025-08-09 23:55:08,705 - src.storage.archive_manager - WARNING - Embedding not found for clip 1c22260d-c821-46c1-a679-3e8717c44b86
+2025-08-09 23:55:08,714 - src.storage.archive_manager - WARNING - Embedding not found for clip c05c4784-609b-4e20-b6a8-1cdc4c1184b7
+2025-08-09 23:55:08,719 - src.storage.archive_manager - WARNING - Embedding not found for clip a8094e4a-5c7d-4a59-92b9-98a53a68b77e
+2025-08-09 23:55:08,726 - src.storage.archive_manager - WARNING - Embedding not found for clip d21b2178-1cc3-477d-83f0-40922a8adc0a
+2025-08-09 23:55:08,732 - src.storage.archive_manager - WARNING - Embedding not found for clip d0188a69-bd3a-4164-bb9e-fd2537e108e4
+2025-08-09 23:55:25,745 - src.core.system - INFO - Generated 10 clips out of 10 attempts
+2025-08-09 23:55:25,773 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-09 23:55:25,773 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-09 23:55:25,773 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-09 23:55:25,773 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-09 23:55:25,773 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-09 23:55:25,773 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-09 23:55:25,773 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-09 23:55:25,773 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-09 23:55:25,773 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-09 23:55:25,774 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-09 23:55:25,774 - src.evolution.map_elites - INFO - Archive update complete. 2/100 cells filled
+2025-08-09 23:55:25,818 - src.storage.archive_manager - ERROR - Failed to store generation summary: 'dict' object has no attribute 'to_dict'
+2025-08-09 23:55:25,818 - src.core.system - INFO - Nightly cycle 1 complete. Generated 4 elite clips
+2025-08-09 23:56:25,824 - src.core.system - INFO - Starting nightly cycle 2
+2025-08-09 23:56:25,886 - src.storage.archive_manager - WARNING - Embedding not found for clip f719d67a-0335-459b-aaaf-1329101fa5ee
+2025-08-09 23:56:25,892 - src.storage.archive_manager - WARNING - Embedding not found for clip 03329969-8a6a-4ae9-a604-e640ef7df07b
+2025-08-09 23:56:25,897 - src.storage.archive_manager - WARNING - Embedding not found for clip d889676a-398c-445b-96c6-fffcd4081e7e
+2025-08-09 23:56:25,902 - src.storage.archive_manager - WARNING - Embedding not found for clip 4440081d-1cb7-4167-9793-8189369e1a08
+2025-08-09 23:56:25,909 - src.storage.archive_manager - WARNING - Embedding not found for clip 8046a955-39d9-4589-950b-b999998391cf
+2025-08-09 23:56:25,914 - src.storage.archive_manager - WARNING - Embedding not found for clip afb83156-ee4c-4821-88e1-ea719752cec4
+2025-08-09 23:56:25,919 - src.storage.archive_manager - WARNING - Embedding not found for clip 27889da6-33dd-443e-90b4-30e272861d3a
+2025-08-09 23:56:25,924 - src.storage.archive_manager - WARNING - Embedding not found for clip c48a7848-41fa-4b6d-9218-1f2ba93f3631
+2025-08-09 23:56:25,929 - src.storage.archive_manager - WARNING - Embedding not found for clip f110c471-b594-4930-99af-b9be03548006
+2025-08-09 23:56:25,938 - src.storage.archive_manager - WARNING - Embedding not found for clip 5f0f7b5e-361b-439d-9cb7-616f5e535d08
+2025-08-09 23:56:25,947 - src.storage.archive_manager - WARNING - Embedding not found for clip 69311f73-ce32-4080-8b0d-4d58f9d49dfd
+2025-08-09 23:56:25,953 - src.storage.archive_manager - WARNING - Embedding not found for clip a327c7ee-a61b-4d34-b9e6-a71557a42931
+2025-08-09 23:56:25,960 - src.storage.archive_manager - WARNING - Embedding not found for clip 2b6a465d-464c-4fe5-ab0e-7d6dac492044
+2025-08-09 23:56:25,965 - src.storage.archive_manager - WARNING - Embedding not found for clip 1a1cdfe7-19e3-47c3-b438-c6725af2b1f9
+2025-08-09 23:56:25,970 - src.storage.archive_manager - WARNING - Embedding not found for clip 8924241f-2b81-4fb8-bef8-e834b36bfc01
+2025-08-09 23:56:25,977 - src.storage.archive_manager - WARNING - Embedding not found for clip 1c22260d-c821-46c1-a679-3e8717c44b86

@@ -1,0 +1,52 @@
+2025-08-10 00:12:49,510 - src.evolution.map_elites - INFO - Initialized MAP-Elites grid with dimensions (10, 10)
+2025-08-10 00:12:49,510 - src.core.system - INFO - Initializing music evolution system...
+2025-08-10 00:12:49,510 - src.generators.music_generator - INFO - Initializing music generator pool...
+2025-08-10 00:12:49,510 - MusicGenGenerator - INFO - Loading MusicGen model: facebook/musicgen-small
+2025-08-10 00:12:51,209 - MusicGenGenerator - INFO - MusicGen model loaded successfully
+2025-08-10 00:12:51,210 - src.generators.music_generator - INFO - MusicGen generator added to pool
+2025-08-10 00:12:51,210 - StableAudioGenerator - INFO - Loading Stable Audio model: stabilityai/stable-audio-open-1.0
+2025-08-10 00:12:51,644 - StableAudioGenerator - INFO - Stable Audio model loaded successfully
+2025-08-10 00:12:51,644 - src.generators.music_generator - INFO - Stable Audio generator added to pool
+2025-08-10 00:12:51,644 - SyntheticGenerator - INFO - Initializing synthetic generator (fallback)
+2025-08-10 00:12:51,644 - src.generators.music_generator - INFO - Synthetic generator added to pool
+2025-08-10 00:12:51,644 - src.generators.music_generator - INFO - Generator pool initialized with 3 generators
+2025-08-10 00:12:51,644 - src.analysis.audio_analyzer - INFO - Initializing audio analyzer...
+2025-08-10 00:12:51,644 - src.analysis.audio_analyzer - INFO - Loading CLAP model: laion/clap-htsat-unfused
+2025-08-10 00:12:52,863 - src.analysis.audio_analyzer - INFO - CLAP model loaded successfully
+2025-08-10 00:12:52,970 - src.analysis.audio_analyzer - WARNING - SpectralRolloff not available in this Essentia version
+2025-08-10 00:12:53,213 - src.analysis.audio_analyzer - INFO - Essentia algorithms initialized
+2025-08-10 00:12:53,213 - src.analysis.audio_analyzer - INFO - Audio analyzer initialization complete
+2025-08-10 00:12:53,213 - src.storage.archive_manager - INFO - Initializing archive manager...
+2025-08-10 00:12:53,243 - src.storage.archive_manager - INFO - No existing vector index found, will create new one
+2025-08-10 00:12:53,244 - src.storage.archive_manager - INFO - Archive manager initialization complete
+2025-08-10 00:12:53,281 - httpx - INFO - HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2025-08-10 00:12:53,282 - src.llm.conversation_manager - INFO - Connected to Ollama at http://localhost:11434
+2025-08-10 00:12:53,282 - src.core.system - INFO - System initialization complete
+2025-08-10 00:12:53,283 - __main__ - INFO - Starting continuous evolution...
+2025-08-10 00:12:53,283 - src.core.system - INFO - Starting continuous evolution mode...
+2025-08-10 00:12:53,283 - src.core.system - WARNING - No taste vector found. Running onboarding first...
+2025-08-10 00:12:53,283 - src.core.system - INFO - Starting taste onboarding...
+2025-08-10 00:14:27,366 - httpx - INFO - HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-10 00:14:27,368 - src.core.system - INFO - Generated 5 seed prompts
+2025-08-10 00:14:27,368 - src.core.system - INFO - Generating seed clip 1/5: mysterious, atmospheric intro giving way to a filtered Jai Paul-esque vocal hook over a pulsing, 128 BPM electronic beat with subtle Aphex Twin-inspired rhythmic nuances.
+2025-08-10 00:16:45,371 - src.analysis.audio_analyzer - WARNING - Essentia feature extraction failed: float() argument must be a string or a real number, not 'tuple'
+2025-08-10 00:16:47,395 - src.core.system - INFO - Generating seed clip 2/5: A haunting, filtered vocal phrase à la Jai Paul, set against a backdrop of eerie, ambient pads and a slow-burning, downtempo electronic rhythm with emphasized kick drum and snappy hi-hats.
+2025-08-10 00:20:31,207 - StableAudioGenerator - ERROR - Stable Audio generation failed: maximum recursion depth exceeded
+2025-08-10 00:20:31,940 - src.analysis.audio_analyzer - WARNING - Essentia feature extraction failed: float() argument must be a string or a real number, not 'tuple'
+2025-08-10 00:20:34,384 - src.core.system - INFO - Generating seed clip 3/5: Mysterious, atmospheric pad section builds into a mid-tempo, energetic drop featuring a distorted, Jai Paul-inspired synth line and a complex, stuttering rhythmic pattern reminiscent of Aphex Twin's 'Selected Ambient Works'.
+2025-08-10 00:22:41,625 - src.analysis.audio_analyzer - WARNING - Essentia feature extraction failed: float() argument must be a string or a real number, not 'tuple'
+2025-08-10 00:22:43,053 - src.core.system - INFO - Generating seed clip 4/5: Mid-tempo, emotive electronic track centered around a soaring, filtered vocal melody in the style of Jai Paul, accompanied by a sparse, atmospheric instrumental arrangement with subtle texture and timbre shifts.
+2025-08-10 00:26:59,104 - StableAudioGenerator - ERROR - Stable Audio generation failed: maximum recursion depth exceeded
+2025-08-10 00:26:59,912 - src.analysis.audio_analyzer - WARNING - Essentia feature extraction failed: float() argument must be a string or a real number, not 'tuple'
+2025-08-10 00:27:01,447 - src.core.system - INFO - Generating seed clip 5/5: Mysterious, downtempo intro dissolves into a dreamy, ambient soundscape featuring an ethereal, Aphex Twin-inspired synth melody and a gentle, pulsing bassline that underscores the track's hypnotic, Jai Paul-esque vibe.
+2025-08-10 00:29:11,133 - src.analysis.audio_analyzer - WARNING - Essentia feature extraction failed: float() argument must be a string or a real number, not 'tuple'
+2025-08-10 00:31:51,899 - src.storage.archive_manager - INFO - Saved taste vector
+2025-08-10 00:31:51,911 - src.storage.archive_manager - INFO - Created new vector index with dimension 512
+2025-08-10 00:31:51,949 - src.core.system - INFO - Taste onboarding complete
+2025-08-10 00:31:51,949 - src.core.system - INFO - Starting nightly cycle 1
+2025-08-10 00:32:03,668 - httpx - INFO - HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-10 00:32:10,124 - src.analysis.audio_analyzer - WARNING - Essentia feature extraction failed: float() argument must be a string or a real number, not 'tuple'
+2025-08-10 00:32:10,482 - src.analysis.audio_analyzer - WARNING - Essentia feature extraction failed: float() argument must be a string or a real number, not 'tuple'
+2025-08-10 00:32:10,816 - src.analysis.audio_analyzer - WARNING - Essentia feature extraction failed: float() argument must be a string or a real number, not 'tuple'
+2025-08-10 00:32:12,516 - src.analysis.audio_analyzer - WARNING - Essentia feature extraction failed: float() argument must be a string or a real number, not 'tuple'
+2025-08-10 00:32:12,831 - src.analysis.audio_analyzer - WARNING - Essentia feature extraction failed: float() argument must be a string or a real number, not 'tuple'

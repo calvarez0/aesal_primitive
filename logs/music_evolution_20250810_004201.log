@@ -1,0 +1,230 @@
+2025-08-10 00:42:01,124 - src.evolution.map_elites - INFO - Initialized MAP-Elites grid with dimensions (10, 10)
+2025-08-10 00:42:01,124 - src.core.system - INFO - Initializing music evolution system...
+2025-08-10 00:42:01,124 - src.generators.music_generator - INFO - Initializing music generator pool...
+2025-08-10 00:42:01,124 - MusicGenGenerator - INFO - Loading MusicGen model: facebook/musicgen-small
+2025-08-10 00:42:03,376 - MusicGenGenerator - INFO - MusicGen model loaded successfully
+2025-08-10 00:42:03,377 - src.generators.music_generator - INFO - MusicGen generator added to pool
+2025-08-10 00:42:03,377 - StableAudioGenerator - INFO - Loading Stable Audio model: stabilityai/stable-audio-open-1.0
+2025-08-10 00:42:03,801 - StableAudioGenerator - INFO - Stable Audio model loaded successfully
+2025-08-10 00:42:03,801 - src.generators.music_generator - INFO - Stable Audio generator added to pool
+2025-08-10 00:42:03,801 - SyntheticGenerator - INFO - Initializing synthetic generator (fallback)
+2025-08-10 00:42:03,801 - src.generators.music_generator - INFO - Synthetic generator added to pool
+2025-08-10 00:42:03,801 - src.generators.music_generator - INFO - Generator pool initialized with 3 generators
+2025-08-10 00:42:03,801 - src.analysis.audio_analyzer - INFO - Initializing audio analyzer...
+2025-08-10 00:42:03,801 - src.analysis.audio_analyzer - INFO - Loading CLAP model: laion/clap-htsat-unfused
+2025-08-10 00:42:04,724 - src.analysis.audio_analyzer - INFO - CLAP model loaded successfully
+2025-08-10 00:42:04,841 - src.analysis.audio_analyzer - WARNING - SpectralRolloff not available in this Essentia version
+2025-08-10 00:42:05,058 - src.analysis.audio_analyzer - INFO - Essentia algorithms initialized
+2025-08-10 00:42:05,059 - src.analysis.audio_analyzer - INFO - Audio analyzer initialization complete
+2025-08-10 00:42:05,059 - src.storage.archive_manager - INFO - Initializing archive manager...
+2025-08-10 00:42:05,085 - src.storage.archive_manager - INFO - No existing vector index found, will create new one
+2025-08-10 00:42:05,085 - src.storage.archive_manager - INFO - Archive manager initialization complete
+2025-08-10 00:42:05,122 - httpx - INFO - HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2025-08-10 00:42:05,124 - src.llm.conversation_manager - INFO - Connected to Ollama at http://localhost:11434
+2025-08-10 00:42:05,125 - src.storage.archive_manager - INFO - Loaded taste vector
+2025-08-10 00:42:05,125 - src.core.system - INFO - Loaded existing taste vector
+2025-08-10 00:42:05,125 - src.core.system - INFO - System initialization complete
+2025-08-10 00:42:05,125 - __main__ - INFO - Starting continuous evolution...
+2025-08-10 00:42:05,125 - src.core.system - INFO - Starting continuous evolution mode...
+2025-08-10 00:42:05,125 - src.core.system - INFO - Starting nightly cycle 1
+2025-08-10 00:44:33,765 - StableAudioGenerator - ERROR - Stable Audio generation failed: '_Interval' object has no attribute '_right_child'
+2025-08-10 00:44:33,889 - StableAudioGenerator - ERROR - Stable Audio generation failed: '_Interval' object has no attribute '_right_child'
+2025-08-10 00:44:33,890 - StableAudioGenerator - ERROR - Stable Audio generation failed: '_Interval' object has no attribute '_right_child'
+2025-08-10 00:44:33,890 - StableAudioGenerator - ERROR - Stable Audio generation failed: '_Interval' object has no attribute '_right_child'
+2025-08-10 00:46:02,817 - StableAudioGenerator - ERROR - Stable Audio generation failed: <torchsde._brownian.brownian_interval._Interval object at 0x397025120>
+2025-08-10 00:46:16,779 - StableAudioGenerator - ERROR - Stable Audio generation failed: <torchsde._brownian.brownian_interval._Interval object at 0x397008b80>
+2025-08-10 00:47:33,192 - StableAudioGenerator - ERROR - Stable Audio generation failed: '_Interval' object has no attribute '_right_child'
+2025-08-10 00:48:07,833 - StableAudioGenerator - ERROR - Stable Audio generation failed: <torchsde._brownian.brownian_interval._Interval object at 0x3968b27a0>
+2025-08-10 00:50:25,719 - StableAudioGenerator - ERROR - Stable Audio generation failed: <torchsde._brownian.brownian_interval._Interval object at 0x3968f7250>
+2025-08-10 00:50:57,010 - StableAudioGenerator - ERROR - Stable Audio generation failed: <torchsde._brownian.brownian_interval._Interval object at 0x3968f7490>
+2025-08-10 00:56:26,116 - StableAudioGenerator - ERROR - Stable Audio generation failed: '_Interval' object has no attribute '_right_child'
+2025-08-10 01:11:21,160 - StableAudioGenerator - ERROR - Stable Audio generation failed: maximum recursion depth exceeded
+2025-08-10 01:26:05,892 - StableAudioGenerator - ERROR - Stable Audio generation failed: maximum recursion depth exceeded
+2025-08-10 03:53:43,346 - StableAudioGenerator - ERROR - Stable Audio generation failed: '_Interval' object has no attribute '_left_child'
+2025-08-10 03:55:40,893 - StableAudioGenerator - ERROR - Stable Audio generation failed: '_Interval' object has no attribute '_left_child'
+2025-08-10 03:55:41,320 - StableAudioGenerator - ERROR - Stable Audio generation failed: list.remove(x): x not in list
+2025-08-10 03:55:42,083 - StableAudioGenerator - ERROR - Stable Audio generation failed: <torchsde._brownian.brownian_interval._Interval object at 0x3968ab490>
+2025-08-10 03:55:42,109 - StableAudioGenerator - ERROR - Stable Audio generation failed: <torchsde._brownian.brownian_interval._Interval object at 0x3968ab520>
+2025-08-10 03:56:39,714 - StableAudioGenerator - ERROR - Stable Audio generation failed: '_Interval' object has no attribute '_left_child'
+2025-08-10 03:59:22,968 - StableAudioGenerator - ERROR - Stable Audio generation failed: '_Interval' object has no attribute '_right_child'
+2025-08-10 03:59:23,088 - StableAudioGenerator - ERROR - Stable Audio generation failed: <torchsde._brownian.brownian_interval._Interval object at 0x3940e5fc0>
+2025-08-10 04:04:07,327 - StableAudioGenerator - ERROR - Stable Audio generation failed: <torchsde._brownian.brownian_interval._Interval object at 0x3940df520>
+2025-08-10 04:04:07,334 - src.generators.music_generator - WARNING - All generators failed, attempting synthetic fallback
+2025-08-10 04:04:07,720 - StableAudioGenerator - ERROR - Stable Audio generation failed: <torchsde._brownian.brownian_interval._Interval object at 0x3940e92d0>
+2025-08-10 04:04:07,721 - src.generators.music_generator - WARNING - All generators failed, attempting synthetic fallback
+2025-08-10 04:14:30,124 - StableAudioGenerator - ERROR - Stable Audio generation failed: maximum recursion depth exceeded
+2025-08-10 04:41:22,342 - src.core.system - INFO - Generated 50 clips out of 50 attempts
+2025-08-10 04:41:22,350 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,350 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,351 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,351 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,351 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,351 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,351 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,351 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,354 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,354 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,355 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,355 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,355 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,355 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,355 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,355 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,355 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,356 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,356 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,356 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,356 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,356 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,356 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,357 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,357 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,358 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,358 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,358 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,358 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,359 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,359 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,359 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,363 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,363 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,363 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,363 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,363 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,363 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,363 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,363 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,363 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,364 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,364 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,366 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,366 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,366 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,366 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,366 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,366 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,367 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 04:41:22,369 - src.evolution.map_elites - INFO - Archive update complete. 23/100 cells filled
+2025-08-10 04:41:22,433 - src.storage.archive_manager - INFO - Created new vector index with dimension 512
+2025-08-10 04:42:36,164 - src.storage.archive_manager - ERROR - Failed to store generation summary: 'dict' object has no attribute 'to_dict'
+2025-08-10 04:42:36,164 - src.core.system - INFO - Nightly cycle 1 complete. Generated 28 elite clips
+2025-08-10 04:43:36,184 - src.core.system - INFO - Starting nightly cycle 2
+2025-08-10 04:44:12,588 - httpx - INFO - HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-10 04:45:09,414 - StableAudioGenerator - ERROR - Stable Audio generation failed: '_Interval' object has no attribute '_left_child'
+2025-08-10 04:45:09,554 - StableAudioGenerator - ERROR - Stable Audio generation failed: list.remove(x): x not in list
+2025-08-10 04:47:02,249 - StableAudioGenerator - ERROR - Stable Audio generation failed: '_Interval' object has no attribute '_left_child'
+2025-08-10 04:47:02,519 - StableAudioGenerator - ERROR - Stable Audio generation failed: <torchsde._brownian.brownian_interval._Interval object at 0x394010160>
+2025-08-10 04:47:02,733 - StableAudioGenerator - ERROR - Stable Audio generation failed: <torchsde._brownian.brownian_interval._Interval object at 0x3941a52d0>
+2025-08-10 04:47:02,827 - StableAudioGenerator - ERROR - Stable Audio generation failed: <torchsde._brownian.brownian_interval._Interval object at 0x3941a5870>
+2025-08-10 05:04:29,598 - StableAudioGenerator - ERROR - Stable Audio generation failed: maximum recursion depth exceeded
+2025-08-10 05:22:17,314 - src.core.system - INFO - Generated 15 clips out of 15 attempts
+2025-08-10 05:22:17,614 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 05:22:17,614 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 05:22:17,614 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 05:22:17,614 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 05:22:17,614 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 05:22:17,614 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 05:22:17,614 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 05:22:17,614 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 05:22:17,615 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 05:22:17,615 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 05:22:17,615 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 05:22:17,615 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 05:22:17,615 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 05:22:17,615 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 05:22:17,615 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 05:22:17,616 - src.evolution.map_elites - INFO - Archive update complete. 31/100 cells filled
+2025-08-10 05:22:17,774 - src.storage.archive_manager - ERROR - Failed to store generation summary: 'dict' object has no attribute 'to_dict'
+2025-08-10 05:22:17,774 - src.core.system - INFO - Nightly cycle 2 complete. Generated 8 elite clips
+2025-08-10 05:23:17,785 - src.core.system - INFO - Starting nightly cycle 3
+2025-08-10 05:23:37,927 - httpx - INFO - HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-10 05:24:43,121 - StableAudioGenerator - ERROR - Stable Audio generation failed: 'BrownianInterval' object has no attribute '_right_child'
+2025-08-10 05:25:46,202 - StableAudioGenerator - ERROR - Stable Audio generation failed: 'BrownianInterval' object has no attribute '_right_child'
+2025-08-10 05:27:15,295 - StableAudioGenerator - ERROR - Stable Audio generation failed: <torchsde._brownian.brownian_interval._Interval object at 0x39aff7d00>
+2025-08-10 05:27:55,521 - StableAudioGenerator - ERROR - Stable Audio generation failed: <torchsde._brownian.brownian_interval._Interval object at 0x39aff8a60>
+2025-08-10 05:29:13,149 - StableAudioGenerator - ERROR - Stable Audio generation failed: <torchsde._brownian.brownian_interval._Interval object at 0x39afd20e0>
+2025-08-10 05:30:34,995 - StableAudioGenerator - ERROR - Stable Audio generation failed: <torchsde._brownian.brownian_interval._Interval object at 0x39afbcaf0>
+2025-08-10 05:44:47,699 - StableAudioGenerator - ERROR - Stable Audio generation failed: No module named 'resampy'
+
+This error is lazily reported, having originally occured in
+  File /Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/librosa/core/audio.py, line 33, in <module>
+
+----> resampy = lazy.load("resampy")
+2025-08-10 06:00:46,326 - StableAudioGenerator - ERROR - Stable Audio generation failed: maximum recursion depth exceeded
+2025-08-10 06:03:52,708 - src.core.system - INFO - Generated 15 clips out of 15 attempts
+2025-08-10 06:03:52,718 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:03:52,718 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:03:52,718 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:03:52,718 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:03:52,718 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:03:52,719 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:03:52,719 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:03:52,719 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:03:52,719 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:03:52,719 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:03:52,719 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:03:52,719 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:03:52,720 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:03:52,720 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:03:52,720 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:03:52,722 - src.evolution.map_elites - INFO - Archive update complete. 36/100 cells filled
+2025-08-10 06:03:52,858 - src.storage.archive_manager - ERROR - Failed to store generation summary: 'dict' object has no attribute 'to_dict'
+2025-08-10 06:03:52,858 - src.core.system - INFO - Nightly cycle 3 complete. Generated 6 elite clips
+2025-08-10 06:04:52,866 - src.core.system - INFO - Starting nightly cycle 4
+2025-08-10 06:05:23,037 - httpx - INFO - HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-10 06:06:27,453 - StableAudioGenerator - ERROR - Stable Audio generation failed: '_Interval' object has no attribute '_right_child'
+2025-08-10 06:06:27,466 - StableAudioGenerator - ERROR - Stable Audio generation failed: '_Interval' object has no attribute '_right_child'
+2025-08-10 06:08:10,782 - StableAudioGenerator - ERROR - Stable Audio generation failed: '_Interval' object has no attribute '_left_child'
+2025-08-10 06:08:11,418 - StableAudioGenerator - ERROR - Stable Audio generation failed: <torchsde._brownian.brownian_interval._Interval object at 0x3968b4430>
+2025-08-10 06:08:57,025 - StableAudioGenerator - ERROR - Stable Audio generation failed: <torchsde._brownian.brownian_interval._Interval object at 0x3968b4040>
+2025-08-10 06:08:57,045 - StableAudioGenerator - ERROR - Stable Audio generation failed: <torchsde._brownian.brownian_interval._Interval object at 0x3968efeb0>
+2025-08-10 06:26:08,338 - StableAudioGenerator - ERROR - Stable Audio generation failed: maximum recursion depth exceeded
+2025-08-10 06:26:08,340 - src.generators.music_generator - WARNING - All generators failed, attempting synthetic fallback
+2025-08-10 06:37:10,039 - src.core.system - INFO - Generated 15 clips out of 15 attempts
+2025-08-10 06:37:10,049 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:37:10,049 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:37:10,049 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:37:10,049 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:37:10,049 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:37:10,050 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:37:10,050 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:37:10,050 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:37:10,051 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:37:10,051 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:37:10,051 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:37:10,051 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:37:10,051 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:37:10,051 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:37:10,051 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 06:37:10,052 - src.evolution.map_elites - INFO - Archive update complete. 40/100 cells filled
+2025-08-10 06:37:10,146 - src.storage.archive_manager - ERROR - Failed to store generation summary: 'dict' object has no attribute 'to_dict'
+2025-08-10 06:37:10,146 - src.core.system - INFO - Nightly cycle 4 complete. Generated 4 elite clips
+2025-08-10 06:38:10,156 - src.core.system - INFO - Starting nightly cycle 5
+2025-08-10 06:38:27,066 - httpx - INFO - HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-10 06:40:18,229 - StableAudioGenerator - ERROR - Stable Audio generation failed: list.remove(x): x not in list
+2025-08-10 06:40:18,258 - StableAudioGenerator - ERROR - Stable Audio generation failed: <torchsde._brownian.brownian_interval._Interval object at 0x3941d5fc0>
+2025-08-10 06:42:32,263 - StableAudioGenerator - ERROR - Stable Audio generation failed: <torchsde._brownian.brownian_interval._Interval object at 0x3941e6b00>
+2025-08-10 06:44:25,983 - StableAudioGenerator - ERROR - Stable Audio generation failed: maximum recursion depth exceeded
+2025-08-10 06:45:01,324 - StableAudioGenerator - ERROR - Stable Audio generation failed: '_Interval' object has no attribute '_left_child'
+2025-08-10 06:45:01,348 - StableAudioGenerator - ERROR - Stable Audio generation failed: '_Interval' object has no attribute '_left_child'
+2025-08-10 07:02:10,573 - StableAudioGenerator - ERROR - Stable Audio generation failed: maximum recursion depth exceeded
+2025-08-10 07:18:18,905 - src.core.system - INFO - Generated 15 clips out of 15 attempts
+2025-08-10 07:18:18,921 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 07:18:18,921 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 07:18:18,922 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 07:18:18,922 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 07:18:18,922 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 07:18:18,922 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 07:18:18,923 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 07:18:18,923 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 07:18:18,923 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 07:18:18,924 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 07:18:18,924 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 07:18:18,924 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 07:18:18,924 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 07:18:18,924 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 07:18:18,925 - src.core.system - WARNING - LLM evaluation failed: 'ConversationManager' object has no attribute '_llm_generate'
+2025-08-10 07:18:18,926 - src.evolution.map_elites - INFO - Archive update complete. 43/100 cells filled
+2025-08-10 07:18:19,011 - src.storage.archive_manager - ERROR - Failed to store generation summary: 'dict' object has no attribute 'to_dict'
+2025-08-10 07:18:19,011 - src.core.system - INFO - Nightly cycle 5 complete. Generated 3 elite clips
+2025-08-10 07:18:19,022 - src.core.system - INFO - Starting morning review...

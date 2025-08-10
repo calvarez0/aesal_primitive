@@ -1,0 +1,40 @@
+2025-08-09 23:11:59,202 - src.evolution.map_elites - INFO - Initialized MAP-Elites grid with dimensions (10, 10)
+2025-08-09 23:11:59,203 - src.core.system - INFO - Initializing music evolution system...
+2025-08-09 23:11:59,203 - src.generators.music_generator - INFO - Initializing music generator pool...
+2025-08-09 23:11:59,203 - MusicGenGenerator - INFO - Loading MusicGen model: facebook/musicgen-small
+2025-08-09 23:12:01,511 - MusicGenGenerator - INFO - MusicGen model loaded successfully
+2025-08-09 23:12:01,511 - src.generators.music_generator - INFO - MusicGen generator added to pool
+2025-08-09 23:12:01,511 - StableAudioGenerator - INFO - Loading Stable Audio model: stabilityai/stable-audio-open-1.0
+2025-08-09 23:18:29,022 - StableAudioGenerator - ERROR - Failed to load Stable Audio model: 
+CosineDPMSolverMultistepScheduler requires the torchsde library but it was not found in your environment. You can install it with pip: `pip install torchsde`
+
+2025-08-09 23:18:29,039 - src.generators.music_generator - WARNING - Stable Audio initialization failed: 
+CosineDPMSolverMultistepScheduler requires the torchsde library but it was not found in your environment. You can install it with pip: `pip install torchsde`
+
+2025-08-09 23:18:29,055 - SyntheticGenerator - INFO - Initializing synthetic generator (fallback)
+2025-08-09 23:18:29,055 - src.generators.music_generator - INFO - Synthetic generator added to pool
+2025-08-09 23:18:29,055 - src.generators.music_generator - INFO - Generator pool initialized with 2 generators
+2025-08-09 23:18:29,055 - src.analysis.audio_analyzer - INFO - Initializing audio analyzer...
+2025-08-09 23:18:29,055 - src.analysis.audio_analyzer - INFO - Loading CLAP model: laion/clap-htsat-unfused
+2025-08-09 23:18:31,085 - src.analysis.audio_analyzer - INFO - CLAP model loaded successfully
+2025-08-09 23:18:31,205 - src.analysis.audio_analyzer - ERROR - Failed to initialize Essentia: module 'essentia.standard' has no attribute 'SpectralRolloffTime'
+2025-08-09 23:18:31,205 - src.analysis.audio_analyzer - INFO - Audio analyzer initialization complete
+2025-08-09 23:18:31,205 - src.storage.archive_manager - INFO - Initializing archive manager...
+2025-08-09 23:18:31,275 - httpx - INFO - HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2025-08-09 23:18:31,280 - src.llm.conversation_manager - INFO - Connected to Ollama at http://localhost:11434
+2025-08-09 23:18:34,980 - src.storage.archive_manager - INFO - Loaded existing vector index with 5 vectors
+2025-08-09 23:18:34,981 - src.storage.archive_manager - INFO - Archive manager initialization complete
+2025-08-09 23:18:34,984 - src.core.system - INFO - System initialization complete
+2025-08-09 23:18:34,984 - __main__ - INFO - Starting nightly evolution cycle...
+2025-08-09 23:18:34,984 - src.core.system - WARNING - No taste vector found. Running onboarding first...
+2025-08-09 23:18:34,984 - src.core.system - INFO - Starting taste onboarding...
+2025-08-09 23:21:04,174 - httpx - INFO - HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-09 23:21:04,179 - src.core.system - INFO - Generated 5 seed prompts
+2025-08-09 23:21:04,179 - src.core.system - INFO - Generating seed clip 1/5: emotional build-up in 15 seconds: Jai Paul-inspired electronic track with eerie synthesizers, arpeggiated piano, and haunting vocal snippets.
+2025-08-09 23:25:15,127 - src.core.system - INFO - Generating seed clip 2/5: layered textures of melancholy: Electronic soundscape featuring atmospheric pads, filtered percussion, and soaring synth leads that evoke a sense of longing.
+2025-08-09 23:25:17,161 - src.core.system - INFO - Generating seed clip 3/5: explosive interest shift: 15-second burst of complex rhythms, distorted basslines, and piercing plucks in a Jai Paul-esque electronic jam.
+2025-08-09 23:27:37,783 - src.core.system - INFO - Generating seed clip 4/5: haunting melody loop: Haunting piano arpeggios with eerie synthesizer accompaniment, building tension for a melancholic drop.
+2025-08-09 23:27:39,690 - src.core.system - INFO - Generating seed clip 5/5: atmospheric intro build: Mysterious ambient opening featuring eerie whispers, reversed sounds, and haunting filtered percussion, setting the stage for an emotional electronic experience.
+2025-08-09 23:34:32,094 - src.storage.archive_manager - INFO - Saved taste vector
+2025-08-09 23:34:32,144 - src.core.system - INFO - Taste onboarding complete
+2025-08-09 23:34:32,145 - src.core.system - INFO - Starting nightly cycle 1

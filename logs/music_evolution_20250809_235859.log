@@ -1,0 +1,62 @@
+2025-08-09 23:58:59,770 - src.evolution.map_elites - INFO - Initialized MAP-Elites grid with dimensions (10, 10)
+2025-08-09 23:58:59,770 - src.core.system - INFO - Initializing music evolution system...
+2025-08-09 23:58:59,770 - src.generators.music_generator - INFO - Initializing music generator pool...
+2025-08-09 23:58:59,770 - MusicGenGenerator - INFO - Loading MusicGen model: facebook/musicgen-small
+2025-08-09 23:59:01,527 - MusicGenGenerator - INFO - MusicGen model loaded successfully
+2025-08-09 23:59:01,527 - src.generators.music_generator - INFO - MusicGen generator added to pool
+2025-08-09 23:59:01,527 - StableAudioGenerator - INFO - Loading Stable Audio model: stabilityai/stable-audio-open-1.0
+2025-08-09 23:59:01,938 - StableAudioGenerator - INFO - Stable Audio model loaded successfully
+2025-08-09 23:59:01,938 - src.generators.music_generator - INFO - Stable Audio generator added to pool
+2025-08-09 23:59:01,938 - SyntheticGenerator - INFO - Initializing synthetic generator (fallback)
+2025-08-09 23:59:01,938 - src.generators.music_generator - INFO - Synthetic generator added to pool
+2025-08-09 23:59:01,938 - src.generators.music_generator - INFO - Generator pool initialized with 3 generators
+2025-08-09 23:59:01,939 - src.analysis.audio_analyzer - INFO - Initializing audio analyzer...
+2025-08-09 23:59:01,939 - src.analysis.audio_analyzer - INFO - Loading CLAP model: laion/clap-htsat-unfused
+2025-08-09 23:59:03,001 - src.analysis.audio_analyzer - INFO - CLAP model loaded successfully
+2025-08-09 23:59:03,112 - src.analysis.audio_analyzer - WARNING - SpectralRolloff not available in this Essentia version
+2025-08-09 23:59:03,120 - src.analysis.audio_analyzer - ERROR - Failed to initialize Essentia: module 'essentia.standard' has no attribute 'ChromaAnalysis'
+2025-08-09 23:59:03,120 - src.analysis.audio_analyzer - INFO - Audio analyzer initialization complete
+2025-08-09 23:59:03,120 - src.storage.archive_manager - INFO - Initializing archive manager...
+2025-08-09 23:59:03,145 - src.storage.archive_manager - INFO - Loaded existing vector index with 5 vectors
+2025-08-09 23:59:03,145 - src.storage.archive_manager - INFO - Archive manager initialization complete
+2025-08-09 23:59:03,187 - httpx - INFO - HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2025-08-09 23:59:03,187 - src.llm.conversation_manager - INFO - Connected to Ollama at http://localhost:11434
+2025-08-09 23:59:03,189 - src.storage.archive_manager - INFO - Loaded taste vector
+2025-08-09 23:59:03,189 - src.core.system - INFO - Loaded existing taste vector
+2025-08-09 23:59:03,189 - src.core.system - INFO - System initialization complete
+2025-08-09 23:59:03,189 - __main__ - INFO - Starting continuous evolution...
+2025-08-09 23:59:03,189 - src.core.system - INFO - Starting continuous evolution mode...
+2025-08-09 23:59:03,189 - src.core.system - INFO - Starting nightly cycle 1
+2025-08-09 23:59:03,211 - src.storage.archive_manager - WARNING - Embedding not found for clip ebfbaa1a-717b-4368-ac4e-e6346d86a400
+2025-08-09 23:59:03,217 - src.storage.archive_manager - WARNING - Embedding not found for clip b017ae1c-bef4-4228-a625-066fd082e45b
+2025-08-09 23:59:03,223 - src.storage.archive_manager - WARNING - Embedding not found for clip 06972da9-be86-48bb-85d5-0b2eed8ec204
+2025-08-09 23:59:03,228 - src.storage.archive_manager - WARNING - Embedding not found for clip 9e3775c0-01e8-49cf-b7e0-4eb63394125f
+2025-08-09 23:59:03,235 - src.storage.archive_manager - WARNING - Embedding not found for clip f719d67a-0335-459b-aaaf-1329101fa5ee
+2025-08-09 23:59:03,241 - src.storage.archive_manager - WARNING - Embedding not found for clip 03329969-8a6a-4ae9-a604-e640ef7df07b
+2025-08-09 23:59:03,247 - src.storage.archive_manager - WARNING - Embedding not found for clip d889676a-398c-445b-96c6-fffcd4081e7e
+2025-08-09 23:59:03,252 - src.storage.archive_manager - WARNING - Embedding not found for clip 4440081d-1cb7-4167-9793-8189369e1a08
+2025-08-09 23:59:03,259 - src.storage.archive_manager - WARNING - Embedding not found for clip 8046a955-39d9-4589-950b-b999998391cf
+2025-08-09 23:59:03,265 - src.storage.archive_manager - WARNING - Embedding not found for clip afb83156-ee4c-4821-88e1-ea719752cec4
+2025-08-09 23:59:03,271 - src.storage.archive_manager - WARNING - Embedding not found for clip 27889da6-33dd-443e-90b4-30e272861d3a
+2025-08-09 23:59:03,278 - src.storage.archive_manager - WARNING - Embedding not found for clip c48a7848-41fa-4b6d-9218-1f2ba93f3631
+2025-08-09 23:59:03,284 - src.storage.archive_manager - WARNING - Embedding not found for clip f110c471-b594-4930-99af-b9be03548006
+2025-08-09 23:59:03,290 - src.storage.archive_manager - WARNING - Embedding not found for clip 5f0f7b5e-361b-439d-9cb7-616f5e535d08
+2025-08-09 23:59:03,296 - src.storage.archive_manager - WARNING - Embedding not found for clip 69311f73-ce32-4080-8b0d-4d58f9d49dfd
+2025-08-09 23:59:03,302 - src.storage.archive_manager - WARNING - Embedding not found for clip a327c7ee-a61b-4d34-b9e6-a71557a42931
+2025-08-09 23:59:03,308 - src.storage.archive_manager - WARNING - Embedding not found for clip 2b6a465d-464c-4fe5-ab0e-7d6dac492044
+2025-08-09 23:59:03,314 - src.storage.archive_manager - WARNING - Embedding not found for clip 1a1cdfe7-19e3-47c3-b438-c6725af2b1f9
+2025-08-09 23:59:03,320 - src.storage.archive_manager - WARNING - Embedding not found for clip 8924241f-2b81-4fb8-bef8-e834b36bfc01
+2025-08-09 23:59:03,326 - src.storage.archive_manager - WARNING - Embedding not found for clip 1c22260d-c821-46c1-a679-3e8717c44b86
+2025-08-09 23:59:05,009 - StableAudioGenerator - ERROR - Stable Audio generation failed: StableAudioPipeline.__call__() got an unexpected keyword argument 'audio_length_in_s'
+2025-08-09 23:59:05,077 - StableAudioGenerator - ERROR - Stable Audio generation failed: StableAudioPipeline.__call__() got an unexpected keyword argument 'audio_length_in_s'
+2025-08-09 23:59:05,077 - StableAudioGenerator - ERROR - Stable Audio generation failed: StableAudioPipeline.__call__() got an unexpected keyword argument 'audio_length_in_s'
+2025-08-09 23:59:05,077 - StableAudioGenerator - ERROR - Stable Audio generation failed: StableAudioPipeline.__call__() got an unexpected keyword argument 'audio_length_in_s'
+2025-08-09 23:59:05,160 - StableAudioGenerator - ERROR - Stable Audio generation failed: StableAudioPipeline.__call__() got an unexpected keyword argument 'audio_length_in_s'
+2025-08-09 23:59:05,160 - StableAudioGenerator - ERROR - Stable Audio generation failed: StableAudioPipeline.__call__() got an unexpected keyword argument 'audio_length_in_s'
+2025-08-09 23:59:05,161 - StableAudioGenerator - ERROR - Stable Audio generation failed: StableAudioPipeline.__call__() got an unexpected keyword argument 'audio_length_in_s'
+2025-08-09 23:59:15,972 - StableAudioGenerator - ERROR - Stable Audio generation failed: StableAudioPipeline.__call__() got an unexpected keyword argument 'audio_length_in_s'
+2025-08-09 23:59:16,599 - StableAudioGenerator - ERROR - Stable Audio generation failed: StableAudioPipeline.__call__() got an unexpected keyword argument 'audio_length_in_s'
+2025-08-09 23:59:19,221 - StableAudioGenerator - ERROR - Stable Audio generation failed: StableAudioPipeline.__call__() got an unexpected keyword argument 'audio_length_in_s'
+2025-08-09 23:59:28,659 - StableAudioGenerator - ERROR - Stable Audio generation failed: StableAudioPipeline.__call__() got an unexpected keyword argument 'audio_length_in_s'
+2025-08-09 23:59:30,037 - StableAudioGenerator - ERROR - Stable Audio generation failed: StableAudioPipeline.__call__() got an unexpected keyword argument 'audio_length_in_s'
+2025-08-09 23:59:41,651 - StableAudioGenerator - ERROR - Stable Audio generation failed: StableAudioPipeline.__call__() got an unexpected keyword argument 'audio_length_in_s'
